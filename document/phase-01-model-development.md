@@ -211,6 +211,7 @@ model = Pipeline(
                 max_iter=1000,
                 class_weight="balanced",
                 random_state=42,
+                solver="liblinear",
             ),
         ),
     ]
